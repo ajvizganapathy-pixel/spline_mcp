@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Claude Code settings
+.claude/
+
+# Environment variables
+.env
+
+# Generated output
+logs/
+exports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build artifacts
+dist/
+build/
